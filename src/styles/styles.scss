@@ -1,0 +1,21 @@
+@import "bootstrap/scss/bootstrap";
+
+.logo {
+  width: 50px;
+  img {
+    width: 100%;
+  }
+}
+
+.product-item {
+  box-sizing: border-box;
+  max-width: 350px;
+  .product-image {
+    width: 260px;
+    height: 280px;
+    img {
+      width: 100%;
+    }
+  }
+}
+
